@@ -1,0 +1,7 @@
+jupyterlab
+pandas
+plotly
+polars
+seaborn
+statsmodels
+
